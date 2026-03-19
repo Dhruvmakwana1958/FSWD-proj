@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhruv Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-slate-900 via-gray-900 to-black text-white pt-20">
+
+<!-- Navbar -->
+<nav class="fixed top-0 w-full bg-black/70 backdrop-blur-md shadow-lg z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-xl font-bold text-cyan-400">Dhruv.dev</h1>
+    <div class="space-x-6">
+      <a href="#about" class="hover:text-cyan-400 transition">About</a>
+      <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+      <a href="#contact" class="hover:text-cyan-400 transition">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="h-screen flex flex-col justify-center items-center text-center px-4">
+  <img src="https://i.pravatar.cc/150?img=3"
+       class="w-40 h-40 rounded-full border-4 border-cyan-400 shadow-lg mb-4 hover:scale-110 transition duration-500">
+
+  <h2 class="text-5xl font-bold mb-2">Hi, I'm Dhruv 👋</h2>
+  <p class="text-gray-300 text-lg">Full Stack Developer</p>
+
+  <div class="mt-6 space-x-4">
+    <a href="#projects" class="bg-cyan-500 px-6 py-2 rounded-lg hover:bg-cyan-600 transition hover:scale-105">
+      Projects
+    </a>
+    <a href="mailto:dhruv@email.com" class="border border-cyan-400 px-6 py-2 rounded-lg hover:bg-cyan-400 hover:text-black transition">
+      Contact
+    </a>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-16 max-w-4xl mx-auto text-center px-4">
+  <h2 class="text-3xl font-bold text-cyan-400 mb-4">About Me</h2>
+  <p class="text-gray-300">
+    I am a passionate Full Stack Developer skilled in HTML, CSS, JavaScript, and currently learning React.
+    I love building modern, responsive, and user-friendly websites.
+  </p>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="py-16 bg-gray-800 px-4">
+  <h2 class="text-3xl text-center font-bold text-cyan-400 mb-10">My Projects</h2>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+    <div class="bg-gray-900 p-6 rounded-xl hover:scale-105 transition shadow-lg">
+      <h3 class="text-xl font-bold mb-2">Portfolio Website</h3>
+      <p class="text-gray-400">Personal responsive portfolio using Tailwind.</p>
+    </div>
+
+    <div class="bg-gray-900 p-6 rounded-xl hover:scale-105 transition shadow-lg">
+      <h3 class="text-xl font-bold mb-2">Event Page</h3>
+      <p class="text-gray-400">College event landing page.</p>
+    </div>
+
+    <div class="bg-gray-900 p-6 rounded-xl hover:scale-105 transition shadow-lg">
+      <h3 class="text-xl font-bold mb-2">Coming Soon</h3>
+      <p class="text-gray-400">More projects will be added.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-16 text-center">
+  <h2 class="text-3xl font-bold text-cyan-400 mb-4">Contact Me</h2>
+  <p class="text-gray-300">Email: dhruv@email.com</p>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-center py-4 text-gray-400">
+  © 2026 Dhruv Makwana
+</footer>
+
+</body>
+</html>
